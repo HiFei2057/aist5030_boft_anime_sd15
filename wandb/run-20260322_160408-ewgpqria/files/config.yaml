@@ -1,0 +1,211 @@
+_wandb:
+    value:
+        cli_version: 0.21.0
+        e:
+            klbtnwyedn96bylzl4typ5uv544hrn0r:
+                args:
+                    - --pretrained_model_name_or_path=/root/autodl-tmp/peft/examples/boft_dreambooth/model
+                    - --instance_data_dir=/root/autodl-tmp/peft/examples/boft_dreambooth/small
+                    - --output_dir=/root/autodl-tmp/peft/examples/boft_dreambooth/output/boft_lr1e-5_steps8000_nbf1
+                    - --wandb_project_name=dreambooth_boft
+                    - --wandb_run_name=small_style_boft_lr1e-5_steps8000_nbf1
+                    - --instance_prompt=anime style portrait
+                    - --validation_prompt=anime style portrait
+                    - --resolution=512
+                    - --train_batch_size=1
+                    - --num_dataloader_workers=2
+                    - --lr_scheduler=constant
+                    - --lr_warmup_steps=0
+                    - --use_boft
+                    - --boft_block_num=8
+                    - --boft_block_size=0
+                    - --boft_n_butterfly_factor=1
+                    - --boft_dropout=0.1
+                    - --boft_bias=boft_only
+                    - --learning_rate=1e-5
+                    - --max_train_steps=8000
+                    - --checkpointing_steps=1000
+                    - --validation_steps=1000
+                    - --report_to=wandb
+                codePath: examples/boft_dreambooth/train_dreambooth.py
+                codePathLocal: train_dreambooth.py
+                cpu_count: 64
+                cpu_count_logical: 128
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "32212254720"
+                        used: "8782684160"
+                email: christine.yifei.song@outlook.com
+                executable: /root/miniconda3/envs/boft/bin/python3.10
+                git:
+                    commit: 3fb7842e8f514c982cfd3a9bf3ad565e55d7fd54
+                    remote: https://github.com/huggingface/peft
+                gpu: NVIDIA GeForce RTX 4090
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 16384
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090
+                      uuid: GPU-25f1a0af-a1ca-29bc-6062-ac3ea5b7398e
+                host: autodl-container-8ad2498c83-6d75af17
+                memory:
+                    total: "1081810956288"
+                os: Linux-5.15.0-78-generic-x86_64-with-glibc2.35
+                program: /root/autodl-tmp/peft/examples/boft_dreambooth/train_dreambooth.py
+                python: CPython 3.10.20
+                root: /root/autodl-tmp/peft/examples/boft_dreambooth
+                startedAt: "2026-03-22T08:04:08.250321Z"
+                writerId: klbtnwyedn96bylzl4typ5uv544hrn0r
+        m: []
+        python_version: 3.10.20
+        t:
+            "1":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 83
+                - 98
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 83
+                - 98
+            "3":
+                - 2
+                - 13
+                - 61
+            "4": 3.10.20
+            "5": 0.21.0
+            "6": 4.54.0
+            "12": 0.21.0
+            "13": linux-x86_64
+adam_beta1:
+    value: 0.9
+adam_beta2:
+    value: 0.999
+adam_epsilon:
+    value: 1e-08
+adam_weight_decay:
+    value: 0.01
+allow_tf32:
+    value: false
+boft_bias:
+    value: boft_only
+boft_block_num:
+    value: 8
+boft_block_size:
+    value: 0
+boft_dropout:
+    value: 0.1
+boft_n_butterfly_factor:
+    value: 1
+center_crop:
+    value: false
+checkpointing_steps:
+    value: 1000
+class_data_dir:
+    value: null
+class_prompt:
+    value: null
+enable_xformers_memory_efficient_attention:
+    value: false
+gradient_accumulation_steps:
+    value: 1
+gradient_checkpointing:
+    value: false
+hub_model_id:
+    value: null
+hub_token:
+    value: null
+instance_data_dir:
+    value: /root/autodl-tmp/peft/examples/boft_dreambooth/small
+instance_prompt:
+    value: anime style portrait
+learning_rate:
+    value: 1e-05
+local_rank:
+    value: -1
+logging_dir:
+    value: logs
+lr_num_cycles:
+    value: 1
+lr_power:
+    value: 1
+lr_scheduler:
+    value: constant
+lr_warmup_steps:
+    value: 0
+max_grad_norm:
+    value: 1
+max_train_steps:
+    value: 8000
+mixed_precision:
+    value: null
+no_tracemalloc:
+    value: false
+num_class_images:
+    value: 100
+num_dataloader_workers:
+    value: 2
+num_train_epochs:
+    value: 1
+num_validation_images:
+    value: 4
+output_dir:
+    value: /root/autodl-tmp/peft/examples/boft_dreambooth/output/boft_lr1e-5_steps8000_nbf1
+pretrained_model_name_or_path:
+    value: /root/autodl-tmp/peft/examples/boft_dreambooth/model
+prior_generation_precision:
+    value: null
+prior_loss_weight:
+    value: 1
+push_to_hub:
+    value: false
+report_to:
+    value: wandb
+resolution:
+    value: 512
+resume_from_checkpoint:
+    value: null
+revision:
+    value: null
+sample_batch_size:
+    value: 4
+scale_lr:
+    value: false
+seed:
+    value: null
+set_grads_to_none:
+    value: false
+tokenizer_name:
+    value: null
+train_batch_size:
+    value: 1
+train_text_encoder:
+    value: false
+use_8bit_adam:
+    value: false
+use_boft:
+    value: true
+validation_prompt:
+    value:
+        - anime style portrait
+validation_steps:
+    value: 1000
+wandb_key:
+    value: null
+wandb_project_name:
+    value: dreambooth_boft
+wandb_run_name:
+    value: small_style_boft_lr1e-5_steps8000_nbf1
+with_prior_preservation:
+    value: false

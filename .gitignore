@@ -1,0 +1,7 @@
+data/
+inference_output_new/
+inference_output/
+model/
+small/
+DeepDanbooru/
+output/

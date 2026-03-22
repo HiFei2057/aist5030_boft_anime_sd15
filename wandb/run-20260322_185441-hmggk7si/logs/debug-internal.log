@@ -1,0 +1,13 @@
+{"time":"2026-03-22T18:54:41.737800267+08:00","level":"INFO","msg":"stream: starting","core version":"0.21.0"}
+{"time":"2026-03-22T18:54:42.486869098+08:00","level":"INFO","msg":"stream: created new stream","id":"hmggk7si"}
+{"time":"2026-03-22T18:54:42.486946758+08:00","level":"INFO","msg":"stream: started","id":"hmggk7si"}
+{"time":"2026-03-22T18:54:42.486971937+08:00","level":"INFO","msg":"handler: started","stream_id":"hmggk7si"}
+{"time":"2026-03-22T18:54:42.48700299+08:00","level":"INFO","msg":"sender: started","stream_id":"hmggk7si"}
+{"time":"2026-03-22T18:54:42.487008851+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"hmggk7si"}
+{"time":"2026-03-22T20:53:10.323555656+08:00","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading output.log","runtime_seconds":0.650381183,"progress":"64.0KB/3.2MB"},{"desc":"uploading wandb-summary.json","runtime_seconds":0.650353169,"progress":"345B/345B"},{"desc":"uploading config.yaml","runtime_seconds":0.257650613,"progress":"5.6KB/5.6KB"}],"total_operations":3}}
+{"time":"2026-03-22T20:53:13.471488824+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-03-22T20:53:16.037499253+08:00","level":"INFO","msg":"stream: closing","id":"hmggk7si"}
+{"time":"2026-03-22T20:53:16.037537395+08:00","level":"INFO","msg":"handler: closed","stream_id":"hmggk7si"}
+{"time":"2026-03-22T20:53:16.037555169+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"hmggk7si"}
+{"time":"2026-03-22T20:53:16.037569209+08:00","level":"INFO","msg":"sender: closed","stream_id":"hmggk7si"}
+{"time":"2026-03-22T20:53:16.037666592+08:00","level":"INFO","msg":"stream: closed","id":"hmggk7si"}

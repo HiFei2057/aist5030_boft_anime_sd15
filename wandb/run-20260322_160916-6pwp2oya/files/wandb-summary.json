@@ -1,0 +1,1 @@
+{"lr":0.0001,"_timestamp":1.7741768623008258e+09,"validation":{"_type":"images/separated","width":512,"height":512,"format":"png","count":1,"filenames":["media/images/validation_14001_aabadfb62081bc673791.png"],"captions":["0: anime character face"]},"_wandb":{"runtime":9904},"_runtime":9904.37462695,"_step":15000,"loss":0.00483300257474184}

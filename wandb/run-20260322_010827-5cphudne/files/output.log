@@ -1,0 +1,222 @@
+03/22/2026 01:08:29 - INFO - __main__ - ***** Running training *****
+03/22/2026 01:08:29 - INFO - __main__ -   Num examples = 20000
+03/22/2026 01:08:29 - INFO - __main__ -   Num batches each epoch = 20000
+03/22/2026 01:08:29 - INFO - __main__ -   Num Epochs = 1
+03/22/2026 01:08:29 - INFO - __main__ -   Instantaneous batch size per device = 1
+03/22/2026 01:08:29 - INFO - __main__ -   Total train batch size (w. parallel, distributed & accumulation) = 1
+03/22/2026 01:08:29 - INFO - __main__ -   Gradient Accumulation steps = 1
+03/22/2026 01:08:29 - INFO - __main__ -   Total optimization steps = 15000
+Steps:   0%|▏                                                                 | 32/15000 [00:16<2:00:27,  2.07it/s, loss=0.184, lr=0.0001]
+Steps:   0%|                                                                                          | 1/15000 [00:01<5:56:00,  1.42s/it]
+Steps:   0%|                                                                  | 2/15000 [00:01<3:39:34,  1.14it/s, loss=0.0145, lr=0.0001]
+Steps:   0%|                                                                  | 3/15000 [00:02<2:54:05,  1.44it/s, loss=0.0669, lr=0.0001]
+Steps:   0%|                                                                  | 4/15000 [00:02<2:32:25,  1.64it/s, loss=0.0276, lr=0.0001]
+Steps:   0%|                                                                   | 5/15000 [00:03<2:20:47,  1.78it/s, loss=0.517, lr=0.0001]
+Steps:   0%|                                                                  | 6/15000 [00:03<2:14:21,  1.86it/s, loss=0.0919, lr=0.0001]
+Steps:   0%|                                                                 | 7/15000 [00:04<2:11:42,  1.90it/s, loss=0.00338, lr=0.0001]
+Steps:   0%|                                                                  | 8/15000 [00:04<2:08:37,  1.94it/s, loss=0.0219, lr=0.0001]
+Steps:   0%|                                                                   | 9/15000 [00:05<2:06:27,  1.98it/s, loss=0.284, lr=0.0001]
+Steps:   0%|                                                                 | 10/15000 [00:05<2:04:12,  2.01it/s, loss=0.0247, lr=0.0001]
+Steps:   0%|                                                                  | 11/15000 [00:06<2:02:47,  2.03it/s, loss=0.132, lr=0.0001]
+Steps:   0%|                                                                  | 12/15000 [00:06<2:02:21,  2.04it/s, loss=0.508, lr=0.0001]
+Steps:   0%|                                                                | 13/15000 [00:07<2:01:35,  2.05it/s, loss=0.00374, lr=0.0001]
+Steps:   0%|                                                                 | 14/15000 [00:07<2:01:16,  2.06it/s, loss=0.0828, lr=0.0001]
+Steps:   0%|                                                                 | 15/15000 [00:08<2:01:07,  2.06it/s, loss=0.0112, lr=0.0001]
+Steps:   0%|                                                                  | 16/15000 [00:08<2:01:09,  2.06it/s, loss=0.262, lr=0.0001]
+Steps:   0%|                                                                  | 17/15000 [00:09<2:01:02,  2.06it/s, loss=0.065, lr=0.0001]
+Steps:   0%|                                                                | 18/15000 [00:09<2:00:56,  2.06it/s, loss=0.00353, lr=0.0001]
+Steps:   0%|                                                                | 19/15000 [00:10<2:01:15,  2.06it/s, loss=0.00476, lr=0.0001]
+Steps:   0%|                                                                 | 20/15000 [00:10<2:01:13,  2.06it/s, loss=0.0475, lr=0.0001]
+Steps:   0%|                                                                | 21/15000 [00:11<2:01:31,  2.05it/s, loss=0.00564, lr=0.0001]
+Steps:   0%|                                                                  | 22/15000 [00:11<2:01:50,  2.05it/s, loss=0.215, lr=0.0001]
+Steps:   0%|                                                                 | 23/15000 [00:12<2:01:25,  2.06it/s, loss=0.0763, lr=0.0001]
+Steps:   0%|                                                                 | 24/15000 [00:12<2:01:06,  2.06it/s, loss=0.0044, lr=0.0001]
+Steps:   0%|                                                                 | 25/15000 [00:13<2:00:50,  2.07it/s, loss=0.0207, lr=0.0001]
+Steps:   0%|                                                                 | 26/15000 [00:13<2:01:05,  2.06it/s, loss=0.0105, lr=0.0001]
+Steps:   0%|                                                                 | 27/15000 [00:14<2:01:01,  2.06it/s, loss=0.0165, lr=0.0001]
+Steps:   0%|                                                                  | 28/15000 [00:14<2:01:01,  2.06it/s, loss=0.371, lr=0.0001]
+Steps:   0%|▏                                                                 | 29/15000 [00:15<2:01:38,  2.05it/s, loss=0.118, lr=0.0001]
+Steps:   0%|▏                                                                | 30/15000 [00:15<2:01:10,  2.06it/s, loss=0.0195, lr=0.0001]
+Steps:   0%|▏                                                                | 31/15000 [00:15<2:01:13,  2.06it/s, loss=0.0157, lr=0.0001]
+Steps:   0%|▏                                                                 | 32/15000 [00:16<2:00:27,  2.07it/s, loss=0.184, lr=0.0001]
+Steps:   0%|▏                                                               | 33/15000 [00:16<2:00:34,  2.07it/s, loss=0.00553, lr=0.0001]
+Steps:   0%|▏                                                               | 34/15000 [00:17<2:00:15,  2.07it/s, loss=0.00786, lr=0.0001]
+Steps:   0%|▏                                                                 | 35/15000 [00:17<1:59:57,  2.08it/s, loss=0.454, lr=0.0001]
+Steps:   0%|▏                                                                 | 36/15000 [00:18<2:00:03,  2.08it/s, loss=0.386, lr=0.0001]
+Steps:   0%|▏                                                                | 37/15000 [00:18<2:00:15,  2.07it/s, loss=0.0236, lr=0.0001]
+Steps:   0%|▏                                                                | 38/15000 [00:19<2:00:38,  2.07it/s, loss=0.0565, lr=0.0001]
+Steps:   0%|▏                                                                | 39/15000 [00:19<2:00:16,  2.07it/s, loss=0.0217, lr=0.0001]
+Steps:   0%|▏                                                                | 40/15000 [00:20<2:01:22,  2.05it/s, loss=0.0977, lr=0.0001]
+Steps:   0%|▏                                                                | 41/15000 [00:20<2:00:50,  2.06it/s, loss=0.0593, lr=0.0001]
+Steps:   0%|▏                                                                | 42/15000 [00:21<2:00:36,  2.07it/s, loss=0.0206, lr=0.0001]
+Steps:   0%|▏                                                               | 43/15000 [00:21<2:00:31,  2.07it/s, loss=0.00919, lr=0.0001]
+Steps:   0%|▏                                                                | 44/15000 [00:22<2:00:21,  2.07it/s, loss=0.0671, lr=0.0001]
+Steps:   0%|▏                                                                | 45/15000 [00:22<1:57:45,  2.12it/s, loss=0.0543, lr=0.0001]
+Steps:   0%|▏                                                                | 46/15000 [00:23<1:55:48,  2.15it/s, loss=0.0261, lr=0.0001]
+Steps:   0%|▏                                                               | 47/15000 [00:23<1:54:49,  2.17it/s, loss=0.00385, lr=0.0001]
+Steps:   0%|▏                                                                | 48/15000 [00:24<1:54:10,  2.18it/s, loss=0.0196, lr=0.0001]
+Steps:   0%|▏                                                                 | 49/15000 [00:24<1:53:28,  2.20it/s, loss=0.163, lr=0.0001]
+Steps:   0%|▏                                                                 | 50/15000 [00:24<1:54:09,  2.18it/s, loss=0.176, lr=0.0001]
+Steps:   0%|▏                                                                 | 51/15000 [00:25<1:53:24,  2.20it/s, loss=0.114, lr=0.0001]
+Steps:   0%|▏                                                                | 52/15000 [00:25<1:52:35,  2.21it/s, loss=0.0402, lr=0.0001]
+Steps:   0%|▏                                                                 | 53/15000 [00:26<1:52:23,  2.22it/s, loss=0.177, lr=0.0001]
+Steps:   0%|▏                                                                | 54/15000 [00:26<1:52:35,  2.21it/s, loss=0.0488, lr=0.0001]
+Steps:   0%|▏                                                                | 55/15000 [00:27<1:52:19,  2.22it/s, loss=0.0158, lr=0.0001]
+Steps:   0%|▏                                                                | 56/15000 [00:27<1:52:13,  2.22it/s, loss=0.0194, lr=0.0001]
+Steps:   0%|▏                                                                | 57/15000 [00:28<1:52:12,  2.22it/s, loss=0.0341, lr=0.0001]
+Steps:   0%|▎                                                                 | 58/15000 [00:28<1:52:11,  2.22it/s, loss=0.078, lr=0.0001]
+Steps:   0%|▎                                                                | 59/15000 [00:29<1:52:14,  2.22it/s, loss=0.0381, lr=0.0001]
+Steps:   0%|▎                                                                | 60/15000 [00:29<1:52:06,  2.22it/s, loss=0.0147, lr=0.0001]
+Steps:   0%|▎                                                                | 61/15000 [00:29<1:51:39,  2.23it/s, loss=0.0165, lr=0.0001]
+Steps:   0%|▎                                                                | 62/15000 [00:30<1:51:51,  2.23it/s, loss=0.0165, lr=0.0001]
+Steps:   0%|▎                                                                 | 63/15000 [00:30<1:51:54,  2.22it/s, loss=0.108, lr=0.0001]
+Steps:   0%|▎                                                                 | 64/15000 [00:31<1:51:58,  2.22it/s, loss=0.144, lr=0.0001]
+Steps:   0%|▎                                                                 | 65/15000 [00:31<1:52:04,  2.22it/s, loss=0.572, lr=0.0001]
+Steps:   0%|▎                                                                | 66/15000 [00:32<1:51:41,  2.23it/s, loss=0.0281, lr=0.0001]
+Steps:   0%|▎                                                                 | 67/15000 [00:32<1:51:33,  2.23it/s, loss=0.232, lr=0.0001]
+Steps:   0%|▎                                                                 | 68/15000 [00:33<1:51:26,  2.23it/s, loss=0.139, lr=0.0001]
+Steps:   0%|▎                                                                | 69/15000 [00:33<1:51:09,  2.24it/s, loss=0.0855, lr=0.0001]
+Steps:   0%|▎                                                                | 70/15000 [00:33<1:50:39,  2.25it/s, loss=0.0795, lr=0.0001]
+Steps:   0%|▎                                                               | 71/15000 [00:34<1:50:29,  2.25it/s, loss=0.00821, lr=0.0001]
+Steps:   0%|▎                                                                 | 72/15000 [00:34<1:50:33,  2.25it/s, loss=0.225, lr=0.0001]
+Steps:   0%|▎                                                                | 73/15000 [00:35<1:50:34,  2.25it/s, loss=0.0559, lr=0.0001]
+Steps:   0%|▎                                                                 | 74/15000 [00:35<1:50:25,  2.25it/s, loss=0.379, lr=0.0001]
+Steps:   0%|▎                                                               | 75/15000 [00:36<1:50:12,  2.26it/s, loss=0.00328, lr=0.0001]
+Steps:   1%|▎                                                                 | 76/15000 [00:36<1:50:42,  2.25it/s, loss=0.019, lr=0.0001]
+Steps:   1%|▎                                                                 | 77/15000 [00:37<1:50:51,  2.24it/s, loss=0.301, lr=0.0001]
+Steps:   1%|▎                                                                | 78/15000 [00:37<1:50:55,  2.24it/s, loss=0.0261, lr=0.0001]
+Steps:   1%|▎                                                               | 79/15000 [00:37<1:51:43,  2.23it/s, loss=0.00548, lr=0.0001]
+Steps:   1%|▎                                                                 | 80/15000 [00:38<1:51:46,  2.22it/s, loss=0.164, lr=0.0001]
+Steps:   1%|▎                                                                | 81/15000 [00:38<1:51:56,  2.22it/s, loss=0.0413, lr=0.0001]
+Steps:   1%|▎                                                                 | 82/15000 [00:39<1:51:48,  2.22it/s, loss=0.272, lr=0.0001]
+Steps:   1%|▎                                                               | 83/15000 [00:39<1:51:32,  2.23it/s, loss=0.00295, lr=0.0001]
+Steps:   1%|▎                                                               | 84/15000 [00:40<1:51:17,  2.23it/s, loss=0.00392, lr=0.0001]
+Steps:   1%|▎                                                                | 85/15000 [00:40<1:51:14,  2.23it/s, loss=0.0117, lr=0.0001]
+Steps:   1%|▎                                                                | 86/15000 [00:41<1:51:06,  2.24it/s, loss=0.0105, lr=0.0001]
+Steps:   1%|▍                                                                  | 87/15000 [00:41<1:51:01,  2.24it/s, loss=0.01, lr=0.0001]
+Steps:   1%|▍                                                                | 88/15000 [00:41<1:50:43,  2.24it/s, loss=0.0503, lr=0.0001]
+Steps:   1%|▍                                                                 | 89/15000 [00:42<1:50:33,  2.25it/s, loss=0.209, lr=0.0001]
+Steps:   1%|▍                                                                | 90/15000 [00:42<1:50:51,  2.24it/s, loss=0.0136, lr=0.0001]
+Steps:   1%|▍                                                                | 91/15000 [00:43<1:51:33,  2.23it/s, loss=0.0478, lr=0.0001]
+Steps:   1%|▍                                                               | 92/15000 [00:43<1:52:04,  2.22it/s, loss=0.00447, lr=0.0001]
+Steps:   1%|▍                                                                | 93/15000 [00:44<1:52:18,  2.21it/s, loss=0.0892, lr=0.0001]
+Steps:   1%|▍                                                                 | 94/15000 [00:44<1:52:03,  2.22it/s, loss=0.117, lr=0.0001]
+Steps:   1%|▍                                                                | 95/15000 [00:45<1:51:30,  2.23it/s, loss=0.0587, lr=0.0001]
+Steps:   1%|▍                                                                 | 96/15000 [00:45<1:51:20,  2.23it/s, loss=0.205, lr=0.0001]
+Steps:   1%|▍                                                               | 97/15000 [00:46<1:51:06,  2.24it/s, loss=0.00799, lr=0.0001]
+Steps:   1%|▍                                                                 | 98/15000 [00:46<1:50:41,  2.24it/s, loss=0.023, lr=0.0001]
+Steps:   1%|▍                                                                | 99/15000 [00:46<1:50:32,  2.25it/s, loss=0.0108, lr=0.0001]
+Steps:   1%|▍                                                                 | 100/15000 [00:47<1:50:12,  2.25it/s, loss=0.26, lr=0.0001]
+Steps:   1%|▍                                                              | 101/15000 [00:47<1:53:04,  2.20it/s, loss=0.00978, lr=0.0001]
+Steps:   1%|▍                                                                | 102/15000 [00:48<1:54:58,  2.16it/s, loss=0.188, lr=0.0001]
+Steps:   1%|▍                                                              | 103/15000 [00:48<1:56:42,  2.13it/s, loss=0.00489, lr=0.0001]
+Steps:   1%|▍                                                                | 104/15000 [00:49<1:57:14,  2.12it/s, loss=0.246, lr=0.0001]
+Steps:   1%|▍                                                               | 105/15000 [00:49<1:57:44,  2.11it/s, loss=0.0961, lr=0.0001]
+Steps:   1%|▍                                                               | 106/15000 [00:50<1:58:28,  2.10it/s, loss=0.0245, lr=0.0001]
+Steps:   1%|▍                                                              | 107/15000 [00:50<1:58:41,  2.09it/s, loss=0.00404, lr=0.0001]
+Steps:   1%|▍                                                                 | 108/15000 [00:51<1:58:35,  2.09it/s, loss=0.13, lr=0.0001]
+Steps:   1%|▍                                                                | 109/15000 [00:51<1:58:45,  2.09it/s, loss=0.251, lr=0.0001]
+Steps:   1%|▍                                                               | 110/15000 [00:52<1:59:09,  2.08it/s, loss=0.0709, lr=0.0001]
+  File "/root/autodl-tmp/peft/examples/boft_dreambooth/train_dreambooth.py", line 632, in <module>
+    main(args)
+  File "/root/autodl-tmp/peft/examples/boft_dreambooth/train_dreambooth.py", line 475, in main
+    model_pred = unet(noisy_latents, timesteps, encoder_hidden_states).sample
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/peft/peft_model.py", line 935, in forward
+    return self.get_base_model()(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/unets/unet_2d_condition.py", line 1279, in forward
+    sample = upsample_block(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/unets/unet_2d_blocks.py", line 2458, in forward
+    hidden_states = attn(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/transformers/transformer_2d.py", line 427, in forward
+    hidden_states = block(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/attention.py", line 514, in forward
+    attn_output = self.attn1(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/attention_processor.py", line 605, in forward
+    return self.processor(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/attention_processor.py", line 3292, in __call__
+    query = attn.to_q(hidden_states)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/peft/tuners/boft/layer.py", line 621, in forward
+    orth_rotate_butterfly = self.cayley_batch(boft_R)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/peft/tuners/boft/layer.py", line 461, in cayley_batch
+    Q = torch.linalg.solve(id_mat + skew_mat, id_mat - skew_mat, left=False)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/root/autodl-tmp/peft/examples/boft_dreambooth/train_dreambooth.py", line 632, in <module>
+    main(args)
+  File "/root/autodl-tmp/peft/examples/boft_dreambooth/train_dreambooth.py", line 475, in main
+    model_pred = unet(noisy_latents, timesteps, encoder_hidden_states).sample
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/peft/peft_model.py", line 935, in forward
+    return self.get_base_model()(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/unets/unet_2d_condition.py", line 1279, in forward
+    sample = upsample_block(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/unets/unet_2d_blocks.py", line 2458, in forward
+    hidden_states = attn(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/transformers/transformer_2d.py", line 427, in forward
+    hidden_states = block(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/attention.py", line 514, in forward
+    attn_output = self.attn1(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/attention_processor.py", line 605, in forward
+    return self.processor(
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/diffusers/models/attention_processor.py", line 3292, in __call__
+    query = attn.to_q(hidden_states)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1518, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1527, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/peft/tuners/boft/layer.py", line 621, in forward
+    orth_rotate_butterfly = self.cayley_batch(boft_R)
+  File "/root/miniconda3/envs/boft/lib/python3.10/site-packages/peft/tuners/boft/layer.py", line 461, in cayley_batch
+    Q = torch.linalg.solve(id_mat + skew_mat, id_mat - skew_mat, left=False)
+KeyboardInterrupt

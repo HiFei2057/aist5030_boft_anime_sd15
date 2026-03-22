@@ -1,0 +1,65 @@
+{
+  "os":  "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.10.20",
+  "startedAt":  "2026-03-21T17:10:41.543604Z",
+  "args":  [
+    "--pretrained_model_name_or_path=/root/autodl-tmp/peft/examples/boft_dreambooth/model",
+    "--instance_data_dir=/root/autodl-tmp/peft/examples/boft_dreambooth/small",
+    "--output_dir=/root/autodl-tmp/peft/examples/boft_dreambooth/output/boft_lr1e-4_steps15000_nbf1",
+    "--wandb_project_name=dreambooth_boft",
+    "--wandb_run_name=small_style_boft_lr1e-4_steps15000_nbf1",
+    "--instance_prompt=anime character face",
+    "--validation_prompt=anime character face",
+    "--resolution=512",
+    "--train_batch_size=1",
+    "--num_dataloader_workers=2",
+    "--lr_scheduler=constant",
+    "--lr_warmup_steps=0",
+    "--use_boft",
+    "--boft_block_num=8",
+    "--boft_block_size=0",
+    "--boft_n_butterfly_factor=1",
+    "--boft_dropout=0.1",
+    "--boft_bias=boft_only",
+    "--learning_rate=1e-4",
+    "--max_train_steps=15000",
+    "--checkpointing_steps=1000",
+    "--validation_steps=1000",
+    "--report_to=wandb"
+  ],
+  "program":  "/root/autodl-tmp/peft/examples/boft_dreambooth/train_dreambooth.py",
+  "codePath":  "examples/boft_dreambooth/train_dreambooth.py",
+  "codePathLocal":  "train_dreambooth.py",
+  "git":  {
+    "remote":  "https://github.com/huggingface/peft",
+    "commit":  "3fb7842e8f514c982cfd3a9bf3ad565e55d7fd54"
+  },
+  "email":  "christine.yifei.song@outlook.com",
+  "root":  "/root/autodl-tmp/peft/examples/boft_dreambooth",
+  "host":  "autodl-container-8ad2498c83-6d75af17",
+  "executable":  "/root/miniconda3/envs/boft/bin/python3.10",
+  "cpu_count":  64,
+  "cpu_count_logical":  128,
+  "gpu":  "NVIDIA GeForce RTX 4090",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "32212254720",
+      "used":  "6129483776"
+    }
+  },
+  "memory":  {
+    "total":  "1081810956288"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4090",
+      "memoryTotal":  "25757220864",
+      "cudaCores":  16384,
+      "architecture":  "Ada",
+      "uuid":  "GPU-25f1a0af-a1ca-29bc-6062-ac3ea5b7398e"
+    }
+  ],
+  "cudaVersion":  "12.8",
+  "writerId":  "tqkxv8xz3tpuwx3dpdl24bm0osmoafxc"
+}

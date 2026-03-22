@@ -1,0 +1,1 @@
+{"validation":{"count":1,"filenames":["media/images/validation_14001_09371899fba46c6ebae7.png"],"captions":["0: anime character face"],"_type":"images/separated","width":512,"height":512,"format":"png"},"_wandb":{"runtime":7106},"_runtime":7106.417663846,"loss":0.009548298083245754,"lr":0.0001,"_timestamp":1.7741839889731724e+09,"_step":15000}
