@@ -28,9 +28,9 @@ cd examples/boft_dreambooth
 
 ## 2) Data structure (`small/`)
 
-This repo uses `small/` as the instance training data folder.
+Download the dataset from `https://www.kaggle.com/datasets/splcher/animefacedataset`.
 
-Expected structure:
+Expected structure (with tags):
 
 ```text
 examples/boft_dreambooth/
@@ -44,6 +44,14 @@ examples/boft_dreambooth/
 │   └── ...
 ├── train_prompt.sh
 └── train_my.sh
+```
+
+For generating the tags, check `https://github.com/KichangKim/DeepDanbooru`. You may directly use the pretrained model to tag the dataset. Here I use `https://github.com/KichangKim/DeepDanbooru/releases/tag/v3-20211112-sgd-e28`.
+
+Run the command:
+
+```bash
+deepdanbooru evaluate ../small --project-path model --allow-folder --allow-gpu --save-txt
 ```
 
 ### Important data rules
